@@ -1,0 +1,19 @@
+data/plugins/TheAceTeam__AceHarness--dsh-plugin.yml
+  s_af8b4b9f955c35::t_7ab81491ab4c74 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "638fc45e8740b982a719d936f3f39d2a9b5be10a",
+  "prompts": {},
+  "sessions": {
+    "s_af8b4b9f955c35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25d98-c238-7db0-9eba-ef44f4b4a5d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zichexuelan <sundaiyue@foxmail.com>"
+    }
+  }
+}
